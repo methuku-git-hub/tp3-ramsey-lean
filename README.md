@@ -24,7 +24,7 @@ subquadratic growth predicted by Mattheus, Mubayi, Nie and Verstraëte.
 **Main theorem.** For the 3-uniform tight path $P$ with three edges,
 
 $$
-r(P,t)=O\!\left(\frac{t^2}{\log\log t}\right).
+r(P,t)=O\left(\frac{t^2}{\log\log t}\right).
 $$
 
 All logarithms in the formalization are natural. The tight path has five distinct
