@@ -5,7 +5,8 @@ This repository contains a Lean 4 and Mathlib formalization of the main theorem 
 Abhishek Dhawan and Abhishek Methuku. The proved declaration is `TP3.ramsey_bound`.
 
 Palomar registered the verified proof at commit `323a2c59f9cf617414b76b26e8449da1faab3eb9`.
-[Palomar entry and editorial review](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000054&version=1).
+
+[Paper page and abstract](https://methuku-git-hub.github.io/papers/tight-path-ramsey/) · [PALOMAR-2026-11-26-000054 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000054&version=1)
 
 ## Abstract
 
