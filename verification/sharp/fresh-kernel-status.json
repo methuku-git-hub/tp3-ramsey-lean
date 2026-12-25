@@ -1,0 +1,14 @@
+{
+  "command": [
+    "lake",
+    "env",
+    "leanchecker",
+    "--fresh",
+    "-v",
+    "Solution"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 187.658,
+  "source_commit": "2538c74948791a887540080f27ab3dde9a6316ae",
+  "log_sha256": "021d67f6b7dea2f65249086df5ff833c8d26cb7bd1997400e2fe4b46d1397647"
+}
