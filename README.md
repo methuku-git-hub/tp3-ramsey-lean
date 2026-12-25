@@ -6,7 +6,7 @@ by Abhishek Dhawan and Abhishek Methuku. The formal targets are
 `TP3.ramsey_sharp_order` and `TP3.independence_bound_sharp`, together with
 the individual upper and lower Ramsey bounds.
 
-[Paper page and abstract](https://methuku-git-hub.github.io/papers/tight-path-ramsey/)
+[Paper page and abstract](https://methuku-git-hub.github.io/papers/tight-path-ramsey/) · [Palomar registry entry](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000122&version=1)
 
 ## The mathematical statement
 
@@ -231,7 +231,8 @@ The exact snapshot `2538c74948791a887540080f27ab3dde9a6316ae` passed Palomar's
 [official mechanical verification](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51724385967)
 and the
 [hosted preflight](https://github.com/methuku-git-hub/tp3-ramsey-lean/actions/runs/51723344601).
-The official mechanical report records no warnings or errors.
+The [archived official mechanical report](https://data.palomar-registry.org/evidence/PALOMAR-2026-12-25-000122-v1/621a11a5d08e1765577f886ad88e6bbfca0a86bc5c6be01894c860a0abdf5763/mechanical-report.json)
+records no warnings or errors.
 Lean's kernel accepted the four theorem statements and five named
 definitions, the independent con-ron checker accepted 17,421 declarations
 in verified mode, and NanoDa passed.
@@ -242,9 +243,11 @@ The local axiom audit checked 408 exported `TP3` declarations and
 reported only `propext`, `Classical.choice`, and `Quot.sound`.
 A fresh Lean kernel replay of the complete Solution environment also passed.
 
-The new Palomar registry entry is pending editorial review and registration.
+Palomar registered this snapshot on 25 December 2026 as
+[PALOMAR-2026-12-25-000122 (version 1)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000122&version=1).
+The automated editorial review completed with no warnings or requested changes.
 The official report and the local checks concern the selected theorem
-statements and exact source commit. Palomar's editorial review is automated.
+statements and exact source commit.
 
 ## Sources and attribution
 
