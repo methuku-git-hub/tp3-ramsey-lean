@@ -1,6 +1,6 @@
 name = "TP3"
 version = "0.1.0"
-defaultTargets = ["TP3"]
+defaultTargets = ["Solution"]
 
 [[require]]
 name = "mathlib"

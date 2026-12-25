@@ -15,3 +15,4 @@ public import TP3.SamplingLemma
 public import TP3.FiniteExtraction
 public import TP3.StructuredIndependence
 public import TP3.MainRamsey
+public import TP3.Sharp.Ramsey

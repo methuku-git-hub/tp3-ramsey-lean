@@ -1,12 +1,9 @@
 module
 
-public import TP3
+public import TP3.Sharp.Ramsey
 
 /-!
-This is the proof entry point. TP3.MainRamsey supplies the unconditional
-declaration TP3.ramsey_bound, using the dependent extraction argument,
-the graph-specific averaged inequality, and the asymptotic reduction.
-
-Challenge.lean is a separate statement-only target for Comparator and is
-not imported into this proof closure.
+The proof of Theorems 1.1 and 1.2 uses the weighted midpoint
+comparison, the vertex and pair restrictions, and the linear
+triple-system construction. Challenge is a separate module.
 -/

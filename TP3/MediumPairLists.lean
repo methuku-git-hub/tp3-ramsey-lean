@@ -11,16 +11,6 @@ open scoped BigOperators
 
 variable {V : Type*} [Fintype V] [DecidableEq V]
 
-theorem pair_eq_pair_of_mem {e : Finset V} (he : e.card=2) {a : V} (ha : a ∈ e) :
-    ∃ b, b ≠ a ∧ e={a,b} := by
-  obtain ⟨x,y,hxy,rfl⟩ := Finset.card_eq_two.mp he
-  rcases Finset.mem_insert.mp ha with hax | hay
-  · subst a
-    exact ⟨y,hxy.symm,rfl⟩
-  · have hay' := Finset.mem_singleton.mp hay
-    subst a
-    exact ⟨x,hxy,by ext z; simp [or_comm]⟩
-
 noncomputable def mediumPairs (H : Finset (Finset V)) (a s : ℝ) : Finset (Finset V) :=
   (allPairs V).filter (fun e => a ≤ ((completions H e).card : ℝ) ∧
     ((completions H e).card : ℝ) ≤ s)

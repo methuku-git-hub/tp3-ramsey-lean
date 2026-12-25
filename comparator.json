@@ -1,8 +1,23 @@
 {
   "challenge_module": "Challenge",
   "solution_module": "Solution",
-  "theorem_names": ["TP3.ramsey_bound"],
-  "definition_names": [],
-  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "theorem_names": [
+    "TP3.independence_bound_sharp",
+    "TP3.ramsey_upper_bound_sharp",
+    "TP3.ramsey_lower_bound_sharp",
+    "TP3.ramsey_sharp_order"
+  ],
+  "definition_names": [
+    "TP3.IsTripleSystem",
+    "TP3.HasTightPath",
+    "TP3.Independent",
+    "TP3.RamseyAt",
+    "TP3.tightRamsey"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
   "enable_nanoda": true
 }
