@@ -5,7 +5,8 @@ This repository contains a Lean 4 and Mathlib formalization of the main theorem 
 Abhishek Dhawan and Abhishek Methuku. The proved declaration is `TP3.ramsey_bound`.
 
 Palomar registered the verified proof at commit `323a2c59f9cf617414b76b26e8449da1faab3eb9`.
-[Palomar entry and editorial review](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000054&version=1).
+
+[Paper page and abstract](https://methuku-git-hub.github.io/papers/tight-path-ramsey/) · [PALOMAR-2026-11-26-000054 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000054&version=1)
 
 ## Abstract
 
@@ -24,7 +25,7 @@ subquadratic growth predicted by Mattheus, Mubayi, Nie and Verstraëte.
 **Main theorem.** For the 3-uniform tight path $P$ with three edges,
 
 $$
-r(P,t)=O\!\left(\frac{t^2}{\log\log t}\right).
+r(P,t)=O\left(\frac{t^2}{\log\log t}\right).
 $$
 
 All logarithms in the formalization are natural. The tight path has five distinct
