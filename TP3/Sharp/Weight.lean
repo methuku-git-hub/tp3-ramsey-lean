@@ -1,6 +1,6 @@
 module
 
-public import TP3.Structure
+public import TP3.CoreStructure
 public import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 
 @[expose] public section

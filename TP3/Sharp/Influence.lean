@@ -218,7 +218,7 @@ theorem sum_blocked (x : V) (hF : IsPairSystem F) (he : e ∈ F)
         (fun v _ => by split <;> simp [hr]) hh
       simpa [hhT] using hs
     · rw [show r T = 0 from rho_zero_of_not_disjoint a F hd]
-      exact Finset.sum_nonneg (fun h _ => by split <;> simp [hr])
+      exact Finset.sum_nonneg (fun h _ => by split <;> simp)
   calc
     _ ≤ ∑ T ∈ A \ usable x F e, ∑ h ∈ N, if h ∈ T then r T else 0 :=
       Finset.sum_le_sum hpoint

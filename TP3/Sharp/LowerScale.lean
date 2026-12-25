@@ -101,7 +101,8 @@ theorem lower_parameters (t : ℕ) (ht : 20000 ≤ t)
       linarith only [hh]
     have h := pow_le_pow_left₀ (show 0≤1-lam/2 by linarith) hbase (t.choose 3)
     rw [← Real.exp_nat_mul] at h
-    convert h using 2 <;> ring
+    convert h using 2
+    ring
   have hpowN : (n:ℝ)^t = Real.exp (T*Real.log (n:ℝ)) := by
     rw [show T=(t:ℝ) from rfl,Real.exp_nat_mul,Real.exp_log hn0]
   refine ⟨n,hnNat,hnsharp,lam,hlam,hlam1,hlamC,?_⟩

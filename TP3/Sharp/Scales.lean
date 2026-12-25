@@ -118,7 +118,7 @@ theorem independence_max_degree (H : Finset (Finset V)) (hH : IsTripleSystem H)
     ∃ S : Finset V, Independent H S ∧
       (1/4000:ℝ)*(Fintype.card V : ℝ)*Real.sqrt (Real.log d/d) ≤ S.card := by
   by_cases hV : Nonempty V
-  · letI := hV
+  · let := hV
     have hdpos : 0 < d := (Real.exp_pos _).trans_le hdlarge
     let s := Real.log d/20
     let z := Real.exp s

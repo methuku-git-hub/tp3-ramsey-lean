@@ -1,6 +1,6 @@
 module
 
-public import TP3.FiniteSampling
+public import TP3.CoreFiniteSampling
 
 @[expose] public section
 

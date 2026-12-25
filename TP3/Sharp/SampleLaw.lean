@@ -1,7 +1,7 @@
 module
 
 public import TP3.CoreFiniteCardinality
-public import TP3.Definitions
+public import TP3.CoreDefinitions
 
 @[expose] public section
 

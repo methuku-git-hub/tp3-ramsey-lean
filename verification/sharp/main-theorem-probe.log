@@ -1,0 +1,27 @@
+TP3.independence_bound_sharp :
+  ∃ c,
+    0 < c ∧
+      ∃ d₀,
+        1 < d₀ ∧
+          ∀ (n : ℕ) (d : ℝ),
+            d₀ ≤ d →
+              ∀ (H : Finset (Finset (Fin n))),
+                TP3.IsTripleSystem H →
+                  ¬TP3.HasTightPath H →
+                    3 * ↑H.card ≤ ↑n * d → ∃ S, TP3.Independent H S ∧ c * ↑n * √(Real.log d / d) ≤ ↑S.card
+'TP3.independence_bound_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP3.ramsey_upper_bound_sharp :
+  ∃ C, 0 < C ∧ ∃ t₀, 3 ≤ t₀ ∧ ∀ (t : ℕ), t₀ ≤ t → ∃ N, ↑N ≤ C * ↑t ^ 2 / Real.log ↑t ∧ TP3.RamseyAt N t
+'TP3.ramsey_upper_bound_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP3.ramsey_lower_bound_sharp :
+  ∃ c, 0 < c ∧ ∃ t₀, 3 ≤ t₀ ∧ ∀ (t : ℕ), t₀ ≤ t → ∃ N, c * ↑t ^ 2 / Real.log ↑t ≤ ↑N ∧ ¬TP3.RamseyAt N t
+'TP3.ramsey_lower_bound_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP3.ramsey_sharp_order :
+  ∃ c C,
+    0 < c ∧
+      0 < C ∧
+        ∃ t₀,
+          3 ≤ t₀ ∧
+            ∀ (t : ℕ),
+              t₀ ≤ t → c * ↑t ^ 2 / Real.log ↑t ≤ ↑(TP3.tightRamsey t) ∧ ↑(TP3.tightRamsey t) ≤ C * ↑t ^ 2 / Real.log ↑t
+'TP3.ramsey_sharp_order' depends on axioms: [propext, Classical.choice, Quot.sound]

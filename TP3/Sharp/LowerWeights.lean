@@ -36,6 +36,7 @@ def redWeight (lam : ℝ) (L : Finset (Finset V)) : ℝ := lam^L.card
 def redSum (lam : ℝ) (A : Finset (Finset V)) : ℝ :=
   ∑ L ∈ legal A, redWeight lam L
 
+omit [DecidableEq V] in
 theorem redWeight_nonneg {lam : ℝ} (hlam : 0 ≤ lam) (L : Finset (Finset V)) :
     0 ≤ redWeight lam L := pow_nonneg hlam _
 

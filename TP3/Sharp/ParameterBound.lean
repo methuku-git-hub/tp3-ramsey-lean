@@ -66,7 +66,7 @@ theorem final_partition (F : Finset (Finset V)) (p z : ℝ) (hp : 0 ≤ p) (hp1 
   intro T _
   rw [final_weight G owner, sample_prob p hp hp1 T]
   by_cases h1 : Independent G T <;> by_cases h2 : Independent F T <;>
-    simp only [h1,h2,ite_true,ite_false,and_true,and_false,false_and,mul_zero,mul_pow]
+    simp only [h1,h2,ite_true,ite_false,and_true,and_false,mul_zero,mul_pow]
   dsimp [u]
   ring
 

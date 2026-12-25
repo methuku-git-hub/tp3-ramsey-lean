@@ -2,7 +2,7 @@ module
 
 public import TP3.CoreLinkPairs
 public import TP3.CorePairGraph
-public import TP3.Links
+public import TP3.CoreLinks
 
 @[expose] public section
 

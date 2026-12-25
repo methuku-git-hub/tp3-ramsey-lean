@@ -15,6 +15,7 @@ variable {G : Finset (Finset V)} (a : Factors G)
 def avoiding (F : Finset (Finset V)) : Finset (Finset V) :=
   Finset.univ.filter (Independent F)
 
+omit [DecidableEq V] in
 @[simp] theorem mem_avoiding {F : Finset (Finset V)} {T : Finset V} :
     T ∈ avoiding F ↔ Independent F T := by simp [avoiding]
 

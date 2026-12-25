@@ -1,6 +1,7 @@
 module
 
 public import TP3.Sharp.Influence
+public import Mathlib.Algebra.BigOperators.Field
 
 @[expose] public section
 
@@ -12,6 +13,7 @@ attribute [local instance] Classical.propDecidable
 variable {V : Type*} [Fintype V] [DecidableEq V]
 variable {G : Finset (Finset V)} (a : Factors G)
 
+omit [Fintype V] in
 /-- Count the newly allowed set after inserting e. Only bonuses for
 affected pairs can decrease; each bonus has a small relative change. -/
 theorem augmented_insert_lower (F : Finset (Finset V)) {e T : Finset V}
@@ -88,7 +90,8 @@ theorem augmented_insert_lower (F : Finset (Finset V)) {e T : Finset V}
   rw [hprod] at hm
   rw [rho,augmented_eq,augmented_eq,a.weight_union ht]
   dsimp [A] at hm
-  convert hm using 1 <;> ring
+  convert hm using 1
+  ring
 
 /-- Allowing any pair of sufficiently small conflict degree increases the
 potential. The constants are deliberately generous. -/

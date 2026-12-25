@@ -1,0 +1,82 @@
+⚠ [1991/2077] Replayed Challenge
+warning: Challenge.lean:58:8: declaration uses `sorry`
+warning: Challenge.lean:67:8: declaration uses `sorry`
+warning: Challenge.lean:73:8: declaration uses `sorry`
+warning: Challenge.lean:79:8: declaration uses `sorry`
+⚠ [1997/2077] Replayed TP3.CorePairSystems
+warning: TP3/CorePairSystems.lean:49:40: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TP3/CorePairSystems.lean:81:17: This simp argument is unused:
+  ← Finset.sum_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [degree]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1998/2077] Replayed TP3.CorePairs
+warning: TP3/CorePairs.lean:35:0: automatically included section variable(s) unused in theorem `TP3.triple_eq_insert_completion`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TP3/CorePairs.lean:106:0: automatically included section variable(s) unused in theorem `TP3.pair_eq_pair_of_mem`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2311/2339] Replayed TP3.CoreFiniteCardinality
+warning: TP3/CoreFiniteCardinality.lean:26:0: automatically included section variable(s) unused in theorem `TP3.FiniteLaw.mean_filter_card`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TP3/CoreFiniteCardinality.lean:31:56: This simp argument is unused:
+  Finset.sum_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2315/2339] Replayed TP3.CoreVertexRestriction
+warning: TP3/CoreVertexRestriction.lean:17:8: automatically included section variable(s) unused in theorem `TP3.mem_vertexRestriction`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TP3/CoreVertexRestriction.lean:21:0: automatically included section variable(s) unused in theorem `TP3.vertex_image_subset`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TP3/CoreVertexRestriction.lean:26:0: automatically included section variable(s) unused in theorem `TP3.vertex_image_injective`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2321/2339] Replayed TP3.CorePairGraph
+warning: TP3/CorePairGraph.lean:19:0: automatically included section variable(s) unused in theorem `TP3.pair_image_injective`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [2339/2339] Replayed AxiomAudit
+info: AxiomAudit.lean:11:0: Audited 408 exported TP3 declarations: only the three permitted axioms.
+info: AxiomAudit.lean:11:0: TP3.independence_bound_sharp: only the permitted axioms.
+info: AxiomAudit.lean:11:0: TP3.ramsey_upper_bound_sharp: only the permitted axioms.
+info: AxiomAudit.lean:11:0: TP3.ramsey_lower_bound_sharp: only the permitted axioms.
+info: AxiomAudit.lean:11:0: TP3.ramsey_sharp_order: only the permitted axioms.
+Build completed successfully (2339 jobs).
